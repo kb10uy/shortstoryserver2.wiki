@@ -9,7 +9,7 @@
     - セリフ: `@name`
 
 ## コマンド
-* `:character <id> <type> <name>`
+* `:character <type> <id> <name>`
     * キャラクターを定義する
     * `<id>`: 文中で参照するための ID
     * `<type>`: キャラクターのタイプ。以下のうちいずれかを指定
